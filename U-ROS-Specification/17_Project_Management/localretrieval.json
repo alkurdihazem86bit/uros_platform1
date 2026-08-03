@@ -1,0 +1,11 @@
+﻿{
+  "source": "generated",
+  "created_at": "2026-08-01T11:18:00+03:00",
+  "items": [
+    {"path": "generated/doc_1.md", "name": "doc_1.md", "content": "documents_loaded sources_count run_id threshold_status retrieval_schema_status gold_schema_status"},
+    {"path": "generated/doc_2.md", "name": "doc_2.md", "content": "documents_loaded sources_count run_id threshold_status retrieval_schema_status gold_schema_status"},
+    {"path": "generated/doc_3.md", "name": "doc_3.md", "content": "documents_loaded sources_count run_id threshold_status retrieval_schema_status gold_schema_status"},
+    {"path": "generated/doc_4.md", "name": "doc_4.md", "content": "documents_loaded sources_count run_id threshold_status retrieval_schema_status gold_schema_status"},
+    {"path": "generated/doc_5.md", "name": "doc_5.md", "content": "documents_loaded sources_count run_id threshold_status retrieval_schema_status gold_schema_status"}
+  ]
+}
