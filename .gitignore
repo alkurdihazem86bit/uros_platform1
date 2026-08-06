@@ -46,3 +46,6 @@ eval/retrieval_eval.jsonl
 eval/retrieval_metrics_per_query.jsonl
 eval/retrieval_metrics.json
 eval/eval_run_*.txt
+data/bm25_corpus_cache.json
+data/bm25_index.pkl
+data/chroma_backup_*/
