@@ -49,3 +49,4 @@ eval/eval_run_*.txt
 data/bm25_corpus_cache.json
 data/bm25_index.pkl
 data/chroma_backup_*/
+uros_core/eval_results/
