@@ -1,0 +1,16 @@
+{
+  "release_name": "uros-baseline",
+  "version": "1.0.0",
+  "policy": {
+    "immutable_artifacts": true,
+    "checksum_algorithm": "sha256",
+    "required_files": [
+      "benchmark_runner_audit.json",
+      "benchmark_runner_audit.csv",
+      "phase2_gate_report.json",
+      "phase3_reproducibility_report.json",
+      "phase4_governance_report.json",
+      "phase5_final_report.json"
+    ]
+  }
+}

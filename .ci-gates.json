@@ -1,0 +1,10 @@
+{
+  "gates": [
+    {"name": "build_gate", "required": true},
+    {"name": "schema_gate", "required": true},
+    {"name": "docs_gate", "required": true},
+    {"name": "benchmark_gate", "required": true},
+    {"name": "regression_gate", "required": true},
+    {"name": "reproducibility_gate", "required": true}
+  ]
+}
