@@ -39,3 +39,5 @@ data/chroma/
 
 release/
 release_manifest_check.json
+
+.gitignoretype
