@@ -1,0 +1,27 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends curl \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN useradd -m uros_ui_user
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt && \
+    pip install --no-cache-dir streamlit
+
+COPY ui/ ui/
+COPY uros_core/utils/ uros_core/utils/
+COPY src/ src/
+
+RUN chown -R uros_ui_user:uros_ui_user /app
+USER uros_ui_user
+
+EXPOSE 8501
+
+CMD ["streamlit", "run", "ui/app.py"]
