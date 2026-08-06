@@ -41,3 +41,6 @@ release/
 release_manifest_check.json
 
 .gitignoretype
+
+eval/retrieval_eval.jsonl
+eval/retrieval_metrics_per_query.jsonl
