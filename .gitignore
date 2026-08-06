@@ -36,3 +36,6 @@ backup_*/
 *.tmp
 *.swp
 data/chroma/
+
+release/
+release_manifest_check.json
