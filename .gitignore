@@ -44,3 +44,5 @@ release_manifest_check.json
 
 eval/retrieval_eval.jsonl
 eval/retrieval_metrics_per_query.jsonl
+eval/retrieval_metrics.json
+eval/eval_run_*.txt
