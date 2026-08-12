@@ -314,7 +314,52 @@ Why now:
   - Evidence: output/regression_gate_1_evidence.json
   - Status: PASS
   - Next: Regression Gate #2 — Metadata filter validation (section_type)
+## ACT-0009 — Gate #2 (Metadata Filter) Evidence and Decision
 
+**Timestamp:** 2026-08-12T13:40:00+03:00  
+**Owner:** Academic Agent  
+**Scope:** `src/retrieval/retriever.py`, FastAPI `/api/v1/search`, ChromaDB collection `uroscollection`
+
+### Purpose
+Document formal evidence and decision for Gate #2 (Metadata Filter), based on prior verified test runs in Study 14 diagnostic bundle.
+
+### Evidence Sources
+- Official Study 14 diagnostic bundle: `03-diagnostic-and-test-evidence-4.md` (attached in U-ROS Handoff Package)
+- Internal logs and test scripts referenced in the bundle
+
+### Test Matrix Summary
+
+| Test Case                     | Expected          | Observed | Pass/Fail |
+|-------------------------------|-------------------|----------|-----------|
+| Direct Chroma valid filter    | 10 results, all match `parentheading` | 10 results, all match | PASS |
+| Direct Chroma impossible filter | 0 results        | 0 results | PASS |
+| Retriever valid filter        | 10 results, no fallback | 10 results, no fallback | PASS |
+| Retriever impossible filter   | 0 results, no fallback | 0 results, no fallback | PASS |
+| Global retrieval (no filter)  | >0 results        | 10 results | PASS |
+
+### Decision
+**Gate #2: PASS**
+
+### Change Boundary
+- No source code changes in this step.
+- No Chroma data changes.
+- No ingestion changes.
+- Only documentation and evidence archival.
+
+### Next Action
+- Commit this change with message: `ACT-0009: Gate #2 (Metadata Filter) documented and closed`.
+### Decision
+**Gate #2: PASS**
+
+### Change Boundary
+- No source code changes in this step.
+- No Chroma data changes.
+- No ingestion changes.
+- Only documentation and evidence archival.
+
+### Next Action
+- Archive evidence files to `docs/study14/verification/`.
+- Commit with message: `ACT-0009: Gate #2 (Metadata Filter) documented and closed`.
 ## 28. Forbidden Actions
 
 DO NOT:
