@@ -1,0 +1,34 @@
+﻿=== Study 14 Full Package Linkage and Verification ===
+Project root: E:\platform\New folder\uros_platform1-main
+Study 14 root: E:\platform\New folder\uros_platform1-main\docs\study14
+Generated: 2026-08-06 04:05:40
+
+Official document status:
+- 01	ALREADY_LINKED (2/9 refs)
+- 02	ALREADY_LINKED (5/9 refs)
+- 03	ALREADY_LINKED (7/9 refs)
+- 04	ALREADY_LINKED (7/9 refs)
+- 05	ALREADY_LINKED (9/9 refs)
+- 06	ALREADY_LINKED (7/9 refs)
+- 07	ALREADY_LINKED (3/9 refs)
+- 08	UPDATED_LINKAGE
+- 09	ALREADY_LINKED (2/9 refs)
+- 10	ALREADY_LINKED (2/9 refs)
+
+Missing official documents:
+- None
+
+Updated with retrieval linkage:
+- 08	E:\platform\New folder\uros_platform1-main\docs\study14\08RiskRegister.md
+
+Unlinked or empty documents:
+- None
+
+Retrieval linkage registry:
+- E:\platform\New folder\uros_platform1-main\docs\study14\rtm\Study14_Retrieval_Linkage.md
+
+Backup directory:
+- E:\platform\New folder\uros_platform1-main\docs\study14\verification\backups
+
+Final status:
+READY_FOR_FULL_PACKAGE_REVIEW

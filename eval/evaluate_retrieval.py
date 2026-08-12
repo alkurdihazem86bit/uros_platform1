@@ -83,9 +83,15 @@ if __name__ == "__main__":
             run_map[qid].append(item)
 
     rows, agg = evaluate(qrels, run_map)
-    (OUT / "retrieval_metrics.json").write_text(json.dumps(agg, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    (OUT / "retrieval_metrics.json").write_text(
+        json.dumps(agg, ensure_ascii=False, indent=2),
+        encoding="utf-8"
+    )
+
     (OUT / "retrieval_metrics_per_query.jsonl").write_text(
         "\n".join(json.dumps(x, ensure_ascii=False) for x in rows),
         encoding="utf-8"
     )
+
     print(json.dumps(agg, ensure_ascii=False, indent=2))
