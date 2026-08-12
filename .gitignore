@@ -148,3 +148,5 @@ generated-*.csv
 *.temp
 *.pid
 *.lock
+.gitignore.bak
+.gitignoretype
