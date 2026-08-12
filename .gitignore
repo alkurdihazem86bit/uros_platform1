@@ -1,52 +1,150 @@
+# =========================
+# Python / Virtual Envs
+# =========================
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-.venv/
+*.py[cod]
+*$py.class
+*.so
+.Python
 venv/
-env/
 venv_ui/
-
+env/
+env_ui/
+.venv/
+.env
 .pytest_cache/
+.mypy_cache/
 .coverage
 htmlcov/
+.hypothesis/
+*.egg-info/
+dist/
+build/
 
-.vscode/
+# =========================
+# IDE / Editor
+# =========================
 .idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 
-.env
-.env.*
-!.env.example
-
-logs/
-*.log
-
-output/
-output2/
-
+# =========================
+# Chroma / Vector Store / Data
+# =========================
+chroma_new/
+chroma/
+vector_store/
+data/
+embeddings/
 model_cache/
 model_cache_local/
 hf_cache/
-
-backup_*/
-
 *.sqlite3
-*.db
+*.bin
+*.pkl
+
+# =========================
+# Evaluation & Runtime Outputs
+# =========================
+eval_results/
+output/
+output2/
+logs/
+metrics/
+reports/
+generated/
+metadata/
+
+# =========================
+# Backup & Temp Files
+# =========================
+*.bak
+*.log
+*.txt.bak
+*_backup_*/
+backup_*/
+*_backup_*
+*.sqlite3-shm
+*.sqlite3-wal
+
+# =========================
+# Diagnostic & Discovery Files
+# =========================
+discovery-*/
+generated-*/
+*-discovery-*.txt
+*-inspection.txt
+*-candidates-inspection.txt
+*-criteria-candidates-inspection.txt
+*-ret-001-candidates-inspection.txt
+*-filter-x-*.txt
+*-retrieval-*.txt
+*-parent-heading-*.txt
+*-metadata-filter-*.txt
+*-global-retrieval-*.txt
+*-filter-gate.txt
+*-after-x.txt
+*-before-x.txt
+*-diff.txt
+*-status-*.txt
+*-hashes.txt
+*-sha256.txt
+
+# =========================
+# UI / Build Artifacts
+# =========================
+node_modules/
+dist/
+build/
+*.html
+*.css
+*.js
+index.html
+
+# =========================
+# Project Tree & Inventory Dumps
+# =========================
+tree_full.csv
+tree_full.txt
+project_tree*.txt
+all_project_files*.txt
+important_files.txt
+evidence_*.csv
+evidence_*.txt
+fact_top*.csv
+search_result*.json
+response*.json
+request.json
+search_body.json
+first_item_pretty.json
+release_manifest*.json
+deployment_files.txt
+uros_backend_bundle*.txt
+git_status_before.txt
+project_directories_filtered.txt
+project_tree_directories.txt
+project_tree_full.txt
+
+# =========================
+# Study14 Handoff / Diagnostic Bundles (Generated)
+# =========================
+01-governance-and-program-control-*.md
+02-code-and-change-state-*.md
+03-diagnostic-and-test-evidence-*.md
+generated-*.md
+generated-*.txt
+generated-*.json
+generated-*.csv
+
+# =========================
+# Misc Runtime / Cache
+# =========================
+*.cache
 *.tmp
-*.swp
-data/chroma/
-
-release/
-release_manifest_check.json
-
-.gitignoretype
-
-eval/retrieval_eval.jsonl
-eval/retrieval_metrics_per_query.jsonl
-eval/retrieval_metrics.json
-eval/eval_run_*.txt
-data/bm25_corpus_cache.json
-data/bm25_index.pkl
-data/chroma_backup_*/
-uros_core/eval_results/
+*.temp
+*.pid
+*.lock
