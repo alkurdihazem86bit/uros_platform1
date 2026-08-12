@@ -351,6 +351,64 @@ Document formal evidence and decision for Gate #2 (Metadata Filter), based on pr
 ### Decision
 **Gate #2: PASS**
 
+## ACT-0010 — v0.3 Release Closure and Linkage
+
+**Timestamp:** 2026-08-13T01:35:00+03:00  
+**Owner:** Academic Agent  
+**Scope:** Program Control, Study 14 governance, release branches and tags
+
+### Purpose
+
+Record the formal closure of the U-ROS v0.3 retrieval baseline, and link the governance layer (Program Control and Study 14 artifacts) to the concrete Git branch, tag, and release notes.
+
+### Release Artifacts
+
+- **Branch:** `release/v0.3`
+- **Tag:** `v0.3`
+- **Release Notes:** `docs/release/v0.3_release_notes.md`
+
+These artifacts define the v0.3 retrieval baseline as it exists at the time of this action.
+
+### Retrieval and Governance Status at v0.3
+
+- **Governance:**
+  - `00_PROGRAM_CONTROL.md` updated through ACT-0009 and ACT-0010.
+  - Study 14 RTM present (`docs/14.md`, `docs/14-RET-01Official.md`).
+  - Acceptance Criteria present (`docs/14/07AcceptanceCriteria.md`).
+  - v0.3 Readiness document present (`docs/14/10v0.3Readiness.md`).
+
+- **Retrieval Gates:**
+  - Gate #1 — Retrieval Regression (benchmark v1, 10 queries): **PASS** (ACT-0008).
+  - Gate #2 — Metadata Filter (Chroma + AdvancedHybridRetriever): **PASS** (ACT-0009).
+
+- **Decision:**  
+  - v0.3 retrieval baseline is **CONDITIONAL GO**, as documented in `docs/release/v0.3_release_notes.md`.
+
+### Known Limitations at v0.3
+
+As of this action, the following limitations remain and are explicitly documented in the release notes:
+
+- Benchmark v2 (100 queries) not yet executed or adopted; S14-BM-EXP-001 expansion study remains **FUTURE**.
+- Full regression suite (citation grounding, abstention, normalization, end-to-end) is **DEFERRED** to v0.4+.
+- Provenance manifests remain **PARTIAL** (missing dataset/generator hashes at run).
+- Local ONNX reranking remains **DISABLED BY DEFAULT** due to `optimum.onnxruntime` unavailability in the local environment.
+
+None of these limitations invalidate the v0.3 conditional Go decision for the minimal hybrid retrieval core.
+
+### Change Boundary
+
+This action:
+
+- Does **not** modify source code.
+- Does **not** modify benchmark datasets or qrels.
+- Does **not** change retrieval behavior.
+- Only:
+  - Records the existence of `release/v0.3` and tag `v0.3`.
+  - Links them to Study 14 governance artifacts and release notes.
+
+### Next Action
+
+- Future work on benchmark v2 and the full regression suite must proceed under a new ACT (e.g., ACT-0011) and a new engineering branch (e.g., `feature/v0.4-prep`), without retroactively modifying the v0.3 baseline.
 ### Change Boundary
 - No source code changes in this step.
 - No Chroma data changes.
