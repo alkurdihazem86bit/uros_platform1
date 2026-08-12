@@ -2,7 +2,7 @@
 
 ## 1. Document Purpose
 
-This document is the primary **Program Control** artifact for the U-ROS platform. It captures the current project state, baselines, architectural decisions, governance and traceability status, execution backlog, and the single next executable action. It is the starting point for any new session and the authoritative summary of “where we are” and “what is next”.[cite: 20]
+This document is the primary **Program Control** artifact for the U-ROS platform. It captures the current project state, baselines, architectural decisions, governance and traceability status, execution backlog, and the single next executable action. It is the starting point for any new session and the authoritative summary of "where we are" and "what is next".[cite: 20]
 
 ## 2. Project Identity
 
@@ -305,6 +305,15 @@ Why now:
 - ACT-0006 (P1): Design S14-BM-EXP-001 (Benchmark Expansion Study) under BM-RET-001 v2 and document its plan. [COMPLETED]
 - ACT-0004 (P2): Expand RTM to cover all Study 14 module and test mappings. [COMPLETED]
 - **ACT-0007 (P0/Future)**: Execute S14-BM-EXP-001 (Benchmark Expansion Study) to generate ≥100 queries and enriched metadata, subject to explicit GO decision allowing data/script modification. [FUTURE - BLOCKED BY FREEZE POLICY]
+- **ACT-0008 (P0)**: Execute Regression Gate #1 — Evaluation core validation. [COMPLETED]
+  - Date: 2026-08-12
+  - Commit: ec079eb
+  - Branch: study14-repository-refactoring
+  - Tests: python eval/evaluate_retrieval.py
+  - Metrics: Recall@10=0.7, MRR=0.226, NDCG@10=0.345, Queries=10
+  - Evidence: output/regression_gate_1_evidence.json
+  - Status: PASS
+  - Next: Regression Gate #2 — Metadata filter validation (section_type)
 
 ## 28. Forbidden Actions
 
@@ -354,6 +363,6 @@ Evidence Strength: HIGH for traceability necessity, HIGH for specific Study 14 b
 
 ## 32. Document Version / Date / Hash
 
-- Version: v1.0-governance-closed.
-- Date: 2026-08-11.
-- Hash (SHA256): DE9AA9DEC50FCF7B942198A17FB1E55B843D15A6D1C6873E703643B236715398
+- Version: v1.1-governance-gate1-closed.
+- Date: 2026-08-12.
+- Hash (SHA256): A5E3F9D83190A74B1AF0583883B07A2627393AF510B5B063C1AFA6A86BE165A0
