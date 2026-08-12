@@ -1,0 +1,20 @@
+﻿{
+    "Gate":  "Regression Gate #1",
+    "Commit":  "ec079eb",
+    "Branch":  "study14-repository-refactoring",
+    "Timestamp":  "2026-08-12T04:24:33Z",
+    "Dataset":  "eval/benchmark_dataset.jsonl (v1, 10 queries)",
+    "Command":  "python eval/evaluate_retrieval.py",
+    "Metrics":  {
+                    "NDCGAt10":  0.34495664575514806,
+                    "Queries":  10,
+                    "MRR":  0.22583333333333333,
+                    "RecallAt10":  0.7
+                },
+    "ExitCode":  0,
+    "Environment":  {
+                        "Python":  "Python 3.12.3",
+                        "Venv":  "E:\\platform\\New folder\\uros_platform1-main\\venv"
+                    },
+    "Result":  "PASS"
+}
