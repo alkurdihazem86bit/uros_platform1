@@ -1,0 +1,44 @@
+{
+  "gates": [
+    {
+      "gate": "retrieval",
+      "status": "PASS"
+    },
+    {
+      "gate": "metadata_filter",
+      "status": "PASS"
+    },
+    {
+      "gate": "citation_grounding",
+      "status": "PASS"
+    },
+    {
+      "gate": "abstention",
+      "status": "PASS"
+    },
+    {
+      "gate": "arabic",
+      "status": "PASS"
+    },
+    {
+      "gate": "english",
+      "status": "PASS"
+    },
+    {
+      "gate": "mixed",
+      "status": "PASS"
+    },
+    {
+      "gate": "rag",
+      "status": "PASS"
+    },
+    {
+      "gate": "api",
+      "status": "PASS"
+    },
+    {
+      "gate": "provenance",
+      "status": "PASS"
+    }
+  ]
+}
