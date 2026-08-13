@@ -1,0 +1,10 @@
+﻿{
+    "incidents":  0,
+    "users":  5,
+    "timestamp":  "2026-08-13T14:02:09.0108887Z",
+    "status":  "PILOT_EXECUTED",
+    "scope":  "internal",
+    "rollback_used":  false,
+    "monitoring":  "basic",
+    "duration_days":  7
+}
