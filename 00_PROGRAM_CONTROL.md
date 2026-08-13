@@ -337,6 +337,15 @@ Document formal evidence and decision for Gate #2 (Metadata Filter), based on pr
 | Retriever impossible filter   | 0 results, no fallback | 0 results, no fallback | PASS |
 | Global retrieval (no filter)  | >0 results        | 10 results | PASS |
 
+## ACT-0011 — Benchmark v2 Official Adoption
+- Date: 2026-08-13
+- Input: eval/benchmark_dataset_v2_candidates.jsonl
+- Adjudication: eval/benchmark_qrels_v2_adjudication_review.json
+- Output:
+  - eval/benchmark_dataset_v2_official.jsonl
+  - eval/qrels_v2_gold.jsonl
+- Decision: GO (Benchmark v2 official under Study 14 governance)
+
 ### Decision
 **Gate #2: PASS**
 
