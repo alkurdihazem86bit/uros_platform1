@@ -1,0 +1,14 @@
+﻿name: Release Gates
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run gates
+        run: python .github/scripts/run_gates.py
