@@ -478,3 +478,8 @@ Evidence Strength: HIGH for traceability necessity, HIGH for specific Study 14 b
 - Version: v1.1-governance-gate1-closed.
 - Date: 2026-08-12.
 - Hash (SHA256): A5E3F9D83190A74B1AF0583883B07A2627393AF510B5B063C1AFA6A86BE165A0
+## Wave 9 — Commercial Pilot (CLOSED)
+- Date: 2026-08-13
+- Artifacts: commercial/launch_plan.md, commercial/pilot_metrics.json
+- Decision: GO
+- Next: Controlled Pilot execution → Limited Production → GA
