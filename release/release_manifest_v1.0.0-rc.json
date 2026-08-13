@@ -1,0 +1,15 @@
+﻿{
+    "commit":  "5a85938905bb3db9414f81f95e670a4a6f8b23c5",
+    "version":  "1.0.0-rc",
+    "timestamp":  "2026-08-13T13:29:53.5517140Z",
+    "branch":  "release/v0.3",
+    "gates":  {
+                  "ACT-0014":  "GO",
+                  "ACT-0013":  "GO",
+                  "ACT-0011":  "GO",
+                  "ACT-0012":  "GO",
+                  "Wave6":  "GO",
+                  "Wave5":  "GO"
+              },
+    "status":  "RC_READY"
+}
