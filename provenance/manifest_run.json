@@ -1,0 +1,17 @@
+{
+  "commit_hash": "ca43d526645d704fd44163416a8ecb19cad5be58",
+  "benchmark_hash": "37d2fc3977c8006d75689892989fe63ed7b5da79fe1326f7e9b138b2d017bd24",
+  "qrels_hash": "1271c04497c45529787bbb8481bb4de4fbb060e64ab4aa6ee94ad4c621a693e6",
+  "regression_hash": "7191af6f4d535b03055ed59e8cbab916fa8a770f29ff14d13066a791cdb59673",
+  "configuration_hash": "e89f7c0fc14ae2f5815bc4556411e9946ab803c7e977a1925bfb009b0b5c34d3",
+  "model_provider_identity": "UNKNOWN",
+  "execution_timestamp": "2026-08-13T11:44:04.468092Z",
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "win32"
+  },
+  "code_version": "ca43d526645d704fd44163416a8ecb19cad5be58",
+  "results": "PASS",
+  "provenance_status": "COMPLETE",
+  "manual_verified_allowed": false
+}
