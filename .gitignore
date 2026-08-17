@@ -1,4 +1,4 @@
-# =========================
+﻿# =========================
 # Python / Virtual Envs
 # =========================
 __pycache__/
@@ -150,3 +150,36 @@ generated-*.csv
 *.lock
 .gitignore.bak
 .gitignoretype
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local data and databases
+data/
+chroma/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and generated local evidence
+*.log
+local_evidence_*/
+release/external_deployment/
+
+# Local security scan output
+
+actual_secret_scan_redacted.txt
+
+# Local environment-review outputs
+env_variable_usage.txt
+runtime_env_usage.txt
+compose_env_keys_only.txt
+env_example_diff.txt
+safe_secret_scan_results.txt

@@ -1,5 +1,12 @@
 import sys
 import os
+
+API_BASE_URL = os.getenv(
+    "UROS_API_URL",
+    os.getenv("API_BASE_URL", "http://uros_api:8000"),
+).rstrip("/")
+
+SEARCH_ENDPOINT = f"{API_BASE_URL}/api/v1/search"
 import datetime
 import requests
 import streamlit as st
@@ -13,7 +20,11 @@ from src.retrieval.query_router import AcademicQueryRouter
 
 st.set_page_config(page_title="U-ROS السيادية", page_icon="🏛️", layout="wide")
 
-API_BASE_URL = os.getenv("UROS_API_URL", "http://127.0.0.1:8000")
+API_BASE_URL = os.getenv(
+    "UROS_API_URL",
+    os.getenv("API_BASE_URL", "http://uros_api:8000"),
+)
+SEARCH_ENDPOINT = f"{API_BASE_URL.rstrip('/')}/api/v1/search"
 SEARCH_ENDPOINT = f"{API_BASE_URL.rstrip('/')}/api/v1/search"
 REQUEST_TIMEOUT = 120
 
