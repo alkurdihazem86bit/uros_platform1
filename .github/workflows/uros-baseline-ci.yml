@@ -36,6 +36,9 @@ jobs:
       - name: Run CI gate
         run: .\ci\ci_gate.ps1
 
+      - name: Generate Release Manifest Check
+        run: python .\verify_release_manifest.py
+
       - name: Verify generated artifacts
         run: |
           $requiredFiles = @(
