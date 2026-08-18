@@ -1,4 +1,4 @@
-﻿$root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+$root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 Set-Location $root
 $ErrorActionPreference = "Stop"
 
@@ -7,6 +7,9 @@ if ($LASTEXITCODE -ne 0) { throw "CI gate failed: phase 1" }
 
 python .\phase2_gate_runner_enforced.py
 if ($LASTEXITCODE -ne 0) { throw "CI gate failed: phase 2" }
+
+python .\run_manifest_runner.py
+if ($LASTEXITCODE -ne 0) { throw "CI gate failed: manifest" }
 
 python .\phase3_reproducibility_runner.py
 if ($LASTEXITCODE -ne 0) { throw "CI gate failed: phase 3" }
